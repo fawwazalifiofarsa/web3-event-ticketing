@@ -1,0 +1,35 @@
+node_modules/
+npm-debug.log*
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+keystore/
+keystores/
+*.keystore
+*.jks
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+.npmrc
+
+# Local IDE state, except shared formatting settings
+.idea/
+.vscode/*
+!.vscode/settings.json
+*.iml
+*.swp
+~$*.docx
+
+# Foundry outputs
+/smart-contract/cache/
+/smart-contract/out/
+/smart-contract/snapshots/
+/smart-contract/coverage/
+/smart-contract/lcov.info
