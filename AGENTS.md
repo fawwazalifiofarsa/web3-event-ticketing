@@ -6,7 +6,9 @@
 - Justify and obtain approval for new technologies, dependencies, features or architectural patterns.
 - Define expected behavior and acceptance criteria first. Use test-driven development in small steps. Verify each feature before starting the next. Add fuzz and invariant tests as the relevant behavior becomes available.
 - Prioritize correctness, security, maintainability and gas efficiency. Prefer established OpenZeppelin implementations where appropriate.
-- The owner writes smart contracts manually for learning. Never generate or modify contract business logic unless explicitly requested. Focus AI help on clarification, technical guidance, code and security reviews, test planning and debugging.
+- The owner leads engineering and has final approval over product direction, requirements, architecture, business rules, technical trade-offs, technology choices and scope.
+- AI agents assist with requirements refinement, implementation, testing, debugging, review and routine engineering. They may implement smart contract and application business logic within explicitly approved scope.
+- Present meaningful trade-offs and unresolved decisions before implementing affected functionality. Make routine decisions autonomously within the specifications. Avoid unnecessary complexity and features. Explain important decisions and their consequences in the completion report.
 
 ## Verification and maintenance
 
