@@ -10,6 +10,11 @@
 - AI agents assist with requirements refinement, implementation, testing, debugging, review and routine engineering. They may implement smart contract and application business logic within explicitly approved scope.
 - Present meaningful trade-offs and unresolved decisions before implementing affected functionality. Make routine decisions autonomously within the specifications. Avoid unnecessary complexity and features. Explain important decisions and their consequences in the completion report.
 
+## Solidity documentation
+
+- Use `/** ... */` for NatSpec and `//` for implementation comments. Document contracts, interfaces, libraries, constructors, functions (including internal and private), modifiers, errors, events, structs, enums, constants, immutables and public state variables. Explain private state where useful.
+- Keep NatSpec current and concise. Cover parameters, returns, units, permissions and assumptions where relevant. Use `@inheritdoc` for unchanged inherited behavior where applicable. Prefer descriptive test names and document mock limitations, complex helpers, fuzz assumptions and invariants where useful.
+
 ## Verification and maintenance
 
 - After each source change, run Prettier on changed files only. Use Prettier for Solidity. Add prettier-plugin-java when Java development begins. Keep the npm lockfile with dependency changes.
